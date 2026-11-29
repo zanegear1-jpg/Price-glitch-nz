@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:42:23.459173+00:00",
+  "updated_at": "2026-11-29T20:47:41.666115+00:00",
   "products": [
     {
       "store": "Mitre 10",
@@ -580,8 +580,8 @@
     },
     {
       "store": "Mitre 10",
-      "id": "2043951",
-      "name": "RE Paint Greystone 10L",
+      "id": "2043950",
+      "name": "RE Paint Bush Walk Green 10L",
       "price": 69.0,
       "was_price": null,
       "discount_percent": 0,
@@ -589,8 +589,8 @@
     },
     {
       "store": "Mitre 10",
-      "id": "2043950",
-      "name": "RE Paint Bush Walk Green 10L",
+      "id": "2043951",
+      "name": "RE Paint Greystone 10L",
       "price": 69.0,
       "was_price": null,
       "discount_percent": 0,
