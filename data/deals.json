@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:01:29.489742+00:00",
+  "updated_at": "2026-12-05T20:39:26.646369+00:00",
   "products": [
     {
       "store": "Mitre 10",
@@ -363,16 +363,6 @@
     },
     {
       "store": "Mitre 10",
-      "id": "364635",
-      "name": "Tool Set",
-      "price": 49.98,
-      "was_price": 99.98,
-      "discount_percent": 50,
-      "url": "",
-      "deal_type": "sale"
-    },
-    {
-      "store": "Mitre 10",
       "id": "2045466",
       "name": "Socket Set with Tools 160 Piece 1/2 Inch & 1/2 Inch",
       "price": 258.0,
@@ -432,6 +422,16 @@
       "price": 1496.8,
       "was_price": 1871.0,
       "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "364635",
+      "name": "Tool Set",
+      "price": 49.98,
+      "was_price": 99.98,
+      "discount_percent": 50,
       "url": "",
       "deal_type": "sale"
     },
@@ -757,12 +757,12 @@
     "The Warehouse": {
       "products_found": 0,
       "ok": false,
-      "message": "No matching products returned"
+      "message": "twlnz: clearing the challenge failed: while starting a headless browser: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/camoufox/camoufox/releases\n"
     },
     "Farmers": {
       "products_found": 0,
       "ok": false,
-      "message": "Command '['farmers', 'search', 'home', '--prices', '--limit', '15', '--json']' timed out after 90 seconds; Command '['farmers', 'search', 'clothing', '--prices', '--limit', '15', '--json']' timed out after 90 seconds"
+      "message": "No matching products returned"
     }
   }
 }
