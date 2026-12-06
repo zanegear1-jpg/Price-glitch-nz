@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:41:46.319759+00:00",
+  "updated_at": "2026-12-06T20:42:14.287242+00:00",
   "products": [
     {
       "store": "Mitre 10",
@@ -39,15 +39,6 @@
     },
     {
       "store": "Mitre 10",
-      "id": "2001501",
-      "name": "Tuscany Coffee Table",
-      "price": 299.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
       "id": "2001416",
       "name": "Tuscany Triple Lounger",
       "price": 1199.0,
@@ -60,24 +51,6 @@
       "id": "2001415",
       "name": "Tuscany Double  Lounger",
       "price": 849.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2001414",
-      "name": "Tuscany Single Lounger",
-      "price": 449.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "335977",
-      "name": "Siena Outdoor Corner Lounge Setting 3 Piece",
-      "price": 1999.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -102,63 +75,9 @@
     },
     {
       "store": "Mitre 10",
-      "id": "2054083",
-      "name": "Hanging Pet Egg Chair",
-      "price": 79.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2054045",
-      "name": "Raven Outdoor 3 Piece Lounge Setting",
-      "price": 699.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2054029",
-      "name": "Levin Outdoor 4 Piece Lounge Setting",
-      "price": 799.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2054023",
-      "name": "Mila Outdoor Coffee Table 1300mm",
-      "price": 199.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2027852",
-      "name": "Vivid Outdoor Resin Side Table White",
-      "price": 69.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
       "id": "2027817",
       "name": "Café and Sun Outdoor Relaxing Resin Tub Chair Stone Blue",
       "price": 95.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2054044",
-      "name": "Raven Outdoor Standing Egg Chair",
-      "price": 399.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -180,6 +99,96 @@
       "was_price": null,
       "discount_percent": 0,
       "url": ""
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2027679",
+      "name": "Vivid Outdoor Resin Lounge Chair with Arms White",
+      "price": 99.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2054069",
+      "name": "Luka Outdoor Single Lounge Chair",
+      "price": 599.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2054046",
+      "name": "Raven Outdoor Relaxing Chair",
+      "price": 299.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2054041",
+      "name": "Colorado Outdoor 4 Piece Lounge Setting",
+      "price": 3499.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2027794",
+      "name": "Naples Outdoor Sun Lounger  White",
+      "price": 129.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2027696",
+      "name": "Bali Outdoor Lounge Chair  Teak",
+      "price": 599.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2054067",
+      "name": "Luka Outdoor Triple Lounge Chair",
+      "price": 1199.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2054039",
+      "name": "Capri Outdoor Single Lounge Chair",
+      "price": 249.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2043426",
+      "name": "Sorrento 5 Piece Cube Dining Set with Cover Light Grey",
+      "price": 1200.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
     },
     {
       "store": "Mitre 10",
@@ -210,6 +219,15 @@
     },
     {
       "store": "Mitre 10",
+      "id": "296508",
+      "name": "Auto For Sale Sign W: 355mm, L: 228mm",
+      "price": 12.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": ""
+    },
+    {
+      "store": "Mitre 10",
       "id": "296670",
       "name": "For Sale Sign W: 610mm, L: 482mm Yellow",
       "price": 55.0,
@@ -219,8 +237,8 @@
     },
     {
       "store": "Mitre 10",
-      "id": "296508",
-      "name": "Auto For Sale Sign W: 355mm, L: 228mm",
+      "id": "296504",
+      "name": "House For Sale Sign W: 355mm, L: 228mm",
       "price": 12.0,
       "was_price": null,
       "discount_percent": 0,
@@ -231,15 +249,6 @@
       "id": "296673",
       "name": "Garage Sale Sign",
       "price": 16.98,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "296504",
-      "name": "House For Sale Sign W: 355mm, L: 228mm",
-      "price": 12.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -282,18 +291,18 @@
     },
     {
       "store": "Mitre 10",
-      "id": "2072799",
-      "name": "Crossline Laser with Tripod",
-      "price": 99.0,
+      "id": "205178",
+      "name": "Fortune Series Lock Furniture Set Satin Chrome Plate",
+      "price": 144.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
     },
     {
       "store": "Mitre 10",
-      "id": "205178",
-      "name": "Fortune Series Lock Furniture Set Satin Chrome Plate",
-      "price": 144.0,
+      "id": "2072799",
+      "name": "Crossline Laser with Tripod",
+      "price": 99.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -354,27 +363,19 @@
     },
     {
       "store": "Mitre 10",
-      "id": "208065",
-      "name": "Fortune Series Furniture Spring",
-      "price": 3.28,
+      "id": "205139",
+      "name": "Fortune Series Lock & Latch Spindle 70mm",
+      "price": 4.25,
       "was_price": null,
       "discount_percent": 0,
-      "url": ""
+      "url": "",
+      "deal_type": "catalogue"
     },
     {
       "store": "Mitre 10",
-      "id": "2045466",
-      "name": "Socket Set with Tools 160 Piece 1/2 Inch & 1/2 Inch",
-      "price": 258.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "347128",
-      "name": "Socket and Tool Set 162 Piece",
-      "price": 259.0,
+      "id": "2081551",
+      "name": "Cordless Lawnmower LMO 5-18 Kit Yellow/Black",
+      "price": 1000.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -402,15 +403,6 @@
       "id": "2081553",
       "name": "Cordless Hedge Trimmer 18-50 Kit Yellow",
       "price": 199.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2081551",
-      "name": "Cordless Lawnmower LMO 5-18 Kit Yellow/Black",
-      "price": 1000.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -494,6 +486,15 @@
     },
     {
       "store": "Mitre 10",
+      "id": "2045466",
+      "name": "Socket Set with Tools 160 Piece 1/2 Inch & 1/2 Inch",
+      "price": 258.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": ""
+    },
+    {
+      "store": "Mitre 10",
       "id": "203999",
       "name": "Tool Set",
       "price": 99.98,
@@ -513,6 +514,35 @@
     },
     {
       "store": "Mitre 10",
+      "id": "415405",
+      "name": "Duffle Tool Bag 530mm",
+      "price": 212.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": ""
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2055073",
+      "name": "4-Drawer Tool Chest 66 cm (26in)  H: 465 mm, W: 663 mm, D: 326mm Black",
+      "price": 232.8,
+      "was_price": 291.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "2087322",
+      "name": "53 piece Pink Household Tool Set Not Applicable Pink,Black",
+      "price": 111.2,
+      "was_price": 139.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
       "id": "2027596",
       "name": "Tool Tote 460mm",
       "price": 73.98,
@@ -525,60 +555,6 @@
       "id": "114858",
       "name": "Magnetic Tool and Knife Rack 467mm",
       "price": 18.98,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "415405",
-      "name": "Duffle Tool Bag 530mm",
-      "price": 212.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "235868",
-      "name": "Tool Belt 2 Pocket",
-      "price": 22.08,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2043952",
-      "name": "RE Paint Graphite 10L",
-      "price": 69.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2043951",
-      "name": "RE Paint Greystone 10L",
-      "price": 69.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2043949",
-      "name": "RE Paint Beach White 10L",
-      "price": 69.0,
-      "was_price": null,
-      "discount_percent": 0,
-      "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "2043950",
-      "name": "RE Paint Bush Walk Green 10L",
-      "price": 69.0,
       "was_price": null,
       "discount_percent": 0,
       "url": ""
@@ -615,26 +591,6 @@
     },
     {
       "store": "Mitre 10",
-      "id": "367811",
-      "name": "ID Advanced Interior Low Sheen Paint 10L White",
-      "price": 164.0,
-      "was_price": 205.0,
-      "discount_percent": 20,
-      "url": "",
-      "deal_type": "sale"
-    },
-    {
-      "store": "Mitre 10",
-      "id": "367810",
-      "name": "ID Advanced Interior Low Sheen Paint 4L White",
-      "price": 112.0,
-      "was_price": 140.0,
-      "discount_percent": 20,
-      "url": "",
-      "deal_type": "sale"
-    },
-    {
-      "store": "Mitre 10",
       "id": "361066",
       "name": "Solagard Satin Roof Paint 10L Ironsand",
       "price": 204.0,
@@ -661,16 +617,6 @@
       "was_price": null,
       "discount_percent": 0,
       "url": ""
-    },
-    {
-      "store": "Mitre 10",
-      "id": "408980",
-      "name": "Solagard Roof Paint Satin 10L Colorsteel Ebony",
-      "price": 204.0,
-      "was_price": 255.0,
-      "discount_percent": 20,
-      "url": "",
-      "deal_type": "sale"
     },
     {
       "store": "Mitre 10",
@@ -741,6 +687,76 @@
       "discount_percent": 20,
       "url": "",
       "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "392014",
+      "name": "Solagard Exterior Water Based Paint 10L Light Base",
+      "price": 223.2,
+      "was_price": 279.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "392010",
+      "name": "Solagard Exterior Water Based Paint 4L White",
+      "price": 111.2,
+      "was_price": 139.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "361269",
+      "name": "Solagard Satin Roof Paint 10L Sandstone Grey",
+      "price": 204.0,
+      "was_price": 255.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "360082",
+      "name": "Solagard Satin Roof Paint 10L New Denim Blue",
+      "price": 204.0,
+      "was_price": 255.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "360080",
+      "name": "Solagard Satin Roof Paint 10L Karaka",
+      "price": 204.0,
+      "was_price": 255.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "357213",
+      "name": "Fence Finish Paint 10L Mission Brown",
+      "price": 81.0,
+      "was_price": null,
+      "discount_percent": 0,
+      "url": "",
+      "deal_type": "catalogue"
+    },
+    {
+      "store": "Mitre 10",
+      "id": "392068",
+      "name": "Solagard Exterior Water Based Paint 10L Light Base",
+      "price": 223.2,
+      "was_price": 279.0,
+      "discount_percent": 20,
+      "url": "",
+      "deal_type": "sale"
     }
   ],
   "stores": {
@@ -762,7 +778,7 @@
     "Farmers": {
       "products_found": 0,
       "ok": false,
-      "message": "No matching products returned"
+      "message": "Command '['farmers', 'search', 'clothing', '--prices', '--limit', '15', '--json']' timed out after 90 seconds"
     }
   }
 }
