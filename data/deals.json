@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:08:08.238064+00:00",
+  "updated_at": "2026-12-24T23:04:19.430326+00:00",
   "products": [
     {
       "store": "Mitre 10",
@@ -754,12 +754,12 @@
     "The Warehouse": {
       "products_found": 0,
       "ok": false,
-      "message": "twlnz: clearing the challenge failed: the challenge did not clear in 60s, so try --headful\n"
+      "message": "twlnz: clearing the challenge failed: while starting a headless browser: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/camoufox/camoufox/releases\n"
     },
     "Farmers": {
       "products_found": 0,
       "ok": false,
-      "message": "Command '['farmers', 'search', 'home', '--prices', '--limit', '15', '--json']' timed out after 90 seconds; Command '['farmers', 'search', 'clothing', '--prices', '--limit', '15', '--json']' timed out after 90 seconds"
+      "message": "No matching products returned"
     }
   }
 }
